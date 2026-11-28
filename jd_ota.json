@@ -1,12 +1,12 @@
 {
   "cmd": "update",
-  "version": "v8.9.142",
+  "version": "v8.9.144",
   "enc": true,
-  "seq": 1795867461898,
-  "build": 202611282015,
+  "seq": 1795868428979,
+  "build": 202611282205,
   "url": "http://111.92.241.88:8787/ota/product_monitor_v7.js.enc",
   "url2": "https://cdn.jsdelivr.net/gh/lcovo1210-bit/jd-ota-cmd@main/product_monitor_v7.js.enc",
-  "md5": "e61802dbbc785a23c0a02241a625e745",
+  "md5": "9b9d709301981289b5df3fb0840bc9af",
   "note": "发布器自动生成；cmd=update 时手机自动下载解密校验并重启。下载源逐个降级：url=自建主源（香港 111.92.241.88，最快最稳）→ url2=jsDelivr。seq=单调递增序号，手机端据此识破 CDN 缓存吐出的旧指令。build=脚本内容构建序号（v8.9.49 起），手机端据此拒绝老版本回退（连人工检查更新也拒）",
   "token": "jd-ota-2026"
 }
